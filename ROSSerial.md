@@ -1,8 +1,8 @@
-## Setting up ROSSerial and Arduino for the first time
+# Setting up ROSSerial and Arduino for the first time
 
 Follow the tutorial [here](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup).
 
-## Initializing ROS Serial Server
+# Initializing ROS Serial Server
 
 First find the Serial port your Arduino is connected to, then:
 

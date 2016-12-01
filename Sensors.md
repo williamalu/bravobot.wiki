@@ -1,4 +1,4 @@
-Copied from the [FunRobo repo](github.com/olin-funrobo/) and [Olin Robotics github.io](olinrobotics.github.io)
+Copied from the [FunRobo repo](github.com/olin-funrobo/) and [Olin Robotics github.io](olinrobotics.github.io) and Isaac and Sunny
 
 ## Camera
 `ROS_MASTER_URI=http://10.42.0.77:1311/`

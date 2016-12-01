@@ -34,6 +34,12 @@ The GPS will publish to /fix
 
 `rostopic echo /fix`
 
+Another way to check if it's running:
+File is `gps_print.py` located in documents folder
+Run: `python gps_print.py`
+%% Note: Will stop rosrun nmea... command if it is currently running
+
+
 ## IMU
 
 `rosrun phidgets_imu phidgets_imu_node`

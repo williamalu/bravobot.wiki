@@ -6,4 +6,4 @@ Copied from the [FunRobo repo](github.com/olin-funrobo/) and [Olin Robotics gith
 
 ## IMU
 
-'rosrun phidgets_imu phidgets_imu_node'
+`rosrun phidgets_imu phidgets_imu_node`

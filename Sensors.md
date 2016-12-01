@@ -16,6 +16,15 @@ To check if it's running:
 File is lidar.rviz located in documents folder
 Run: `rviz -d lidar.rviz`
 
+### OLDER LIDAR:
+`rosrun hokuyo_node hokuyo_node /dev/ttyACM*` (Replace * with port number found from command above)
+
+If port is locked:
+Run `sudo chmod a+rw /dev/ttyACM*` (Replace * with port number found from command above) this unlocks that port
+
+To check if it's running:
+`rostopic echo /scan`
+
 
 ## GPS
 

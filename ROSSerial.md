@@ -12,4 +12,5 @@ Note: If a baud rate of 57600 doesn't work, try 115200. All of the documentation
 
 # ROS and Arduino
 
-## ROS_INFO()
+## ROS_INFO() in Arduino
+`nh.loginfo(result);`

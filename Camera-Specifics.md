@@ -16,6 +16,14 @@ Values for Orange Cone:
 * LowerV = 125
 * UpperV = 256
 
+Values for Purple Squares and Borders
+* LowerH = 105
+* UpperH = 180
+* LowerS = 0
+* UpperS = 60 
+* LowerV = 30
+* UpperV = 105
+
 # Table (May be helpful)
 *    Color               Hue      Saturation    Value
 *   Red     ...     163 - 179    161 - 228   116 - 169

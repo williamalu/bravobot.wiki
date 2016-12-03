@@ -1,4 +1,4 @@
-* write function `ROS_Init()` which sets up all of the
+* write function `ROS_Init()` which sets up the node and the callbacks.
 
 * Publish estop status as a `bool` message with metadata telling it what triggered the estop.
 * Subscribe to `/cmd_vel` (Twist)

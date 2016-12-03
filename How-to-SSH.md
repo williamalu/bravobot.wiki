@@ -1,4 +1,4 @@
-Over Ethernet:
+**Over Ethernet:**
 
 1. Plug into odroid and do the network connection thing
 
@@ -12,7 +12,7 @@ Over Ethernet:
 
 6. The password is 'odroid'
 
-Setting up the Network Connection Thing:
+**Setting up the Network Connection Thing:**
 
 1. Click on network connection WiFi symbol for your computer
 
@@ -26,7 +26,7 @@ Setting up the Network Connection Thing:
 
 6. Under method, select "Shared with other computers"
 
-Over WiFi:
+**Over WiFi:**
 
 1. Connect to Olin-Robotics. The password is 'R0B0TS-RULE'
 

@@ -6,6 +6,7 @@
 rosrun uvc_camera uvc_camera_node _device:="/dev/video0" _width:=640 _height:=480 _camera_info_url:="file:///opt/ros/indigo/share/uvc_camera/camera_calibration.yaml"
 
 # Color Tracking 
+rosrun camera_proc color_track
 
 Values for Orange Cone:
 LowerH = 0

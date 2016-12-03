@@ -16,6 +16,8 @@ Values for Orange Cone:
 * LowerV = 125
 * UpperV = 256
 
+![Square](https://github.com/williamalu/bravobot/blob/documentation/squareScreenshot.png)
+
 Values for Purple Squares and Borders
 * LowerH = 105
 * UpperH = 180

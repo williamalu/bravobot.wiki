@@ -9,9 +9,9 @@ rosrun uvc_camera uvc_camera_node _device:="/dev/video0" _width:=640 _height:=48
 rosrun camera_proc color_track
 
 Values for Orange Cone:
-LowerH = 0
-UpperH = 38
-LowerS = 100
-UpperS = 256
-LowerV = 125
-UpperV = 256
+* LowerH = 0
+* UpperH = 38
+* LowerS = 100
+* UpperS = 256
+* LowerV = 125
+* UpperV = 256

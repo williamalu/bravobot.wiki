@@ -10,8 +10,8 @@ rosrun camera_proc color_track
 
 Values for Orange Cone:
 * LowerH = 0
-* UpperH = 38
-* LowerS = 100
-* UpperS = 256
-* LowerV = 125
+* UpperH = 22 (38 originally)
+* LowerS = 110 (100 originally)
+* UpperS = 256 
+* LowerV = 170 (125 originally)
 * UpperV = 256

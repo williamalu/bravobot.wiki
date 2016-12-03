@@ -13,4 +13,6 @@ Note: If a baud rate of 57600 doesn't work, try 115200. All of the documentation
 # ROS and Arduino
 
 ## ROS_INFO() in Arduino
-`nh.loginfo(result);`
+```c++
+nh.loginfo('HELLO!'); //needs to be const char
+```

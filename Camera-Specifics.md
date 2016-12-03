@@ -15,3 +15,12 @@ Values for Orange Cone:
 * UpperS = 256 
 * LowerV = 125
 * UpperV = 256
+
+# Table (May be helpful)
+*    Color               Hue      Saturation    Value
+*   Red     ...     163 - 179    161 - 228   116 - 169
+*   Orange  ...     0 - 12       112 - 227   134 - 255
+*   Yellow  ...     22 - 34      38 - 244    160 - 255
+*   Green   ...     45 - 108     39 - 153    92 - 255
+*   Blue    ...     92 - 135     62 - 176    32 - 126
+*   Purple  ...     109 - 139    58 - 148    43 - 87

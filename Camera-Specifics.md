@@ -13,5 +13,5 @@ Values for Orange Cone:
 * UpperH = 22 (38 originally)
 * LowerS = 110 (100 originally)
 * UpperS = 256 
-* LowerV = 170 (125 originally)
+* LowerV = 125
 * UpperV = 256

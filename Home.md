@@ -1,1 +1,5 @@
 Welcome to the bravobot wiki!
+
+This wiki lists information on how to run bravobot's obstacle avoidance and navigation packages. 
+
+Bravobot is an autonomously operating robotic racecar, built from the ground up for ENG3390 Fundamentals of Robotics at Franklin W. Olin College of Engineering.

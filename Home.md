@@ -6,6 +6,8 @@ This wiki lists information on how to run bravobot's obstacle avoidance and navi
 
 Bravobot is an autonomously operating robotic racecar, built from the ground up for ENG3390 Fundamentals of Robotics at Franklin W. Olin College of Engineering.
 
+It was designed to compete in both individual and group races outdoors, as well as simulate a typical "Uber" pickup sequence where the car has to autonomously navigate to a series of random waypoints designated by a red target marker.
+
 
 ***
 

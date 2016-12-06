@@ -8,6 +8,8 @@ rosrun uvc_camera uvc_camera_node _device:="/dev/video0" _width:=640 _height:=48
 # Color Tracking 
 rosrun camera_proc color_track
 
+![Square](https://github.com/williamalu/bravobot/blob/documentation/cone.png)
+
 Values for Orange Cone and Red Float:
 * Blur = 20
 * LowerH = 0

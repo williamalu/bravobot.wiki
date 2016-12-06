@@ -13,7 +13,7 @@ rosrun camera_proc color_track
 Values for Orange Cone and Red Float:
 * Blur = 20
 * LowerH = 0
-* UpperH = 22 (38 originally)
+* UpperH = 84 (38 originally; this range includes yellows)
 * LowerS = 110 (100 originally)
 * UpperS = 256 
 * LowerV = 125

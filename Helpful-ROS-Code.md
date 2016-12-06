@@ -1,4 +1,6 @@
 ### Tweak params
+Publish to a topic to change a parameter in your code. Probably works the same with most other singular data types. It's a good idea to make one topic per parameter, so all of them are individually changeable.
+
 ```c++
 #include "std_msgs/Float32.h"
 

@@ -1,5 +1,6 @@
-# ROS Communication
+## ROS Communication
 
-## Hindbrain subscribes to...
+### Hindbrain subscribes to
+* 
 
-## Hindbrain publishes to...
+### Hindbrain publishes to

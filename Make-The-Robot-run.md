@@ -35,6 +35,7 @@ rosrun camera_proc camera_cmd
 ### LIDAR
 ```
 ls /dev/ttyACM*
+```
 Save resulting port for LIDAR
 ```
 rosrun urg_node urg_node _serial_port:=/dev/ttyACM* (Replace * with port number found from command above)
@@ -45,5 +46,11 @@ rosrun urg_node urg_node _serial_port:=/dev/ttyACM* (Replace * with port number 
 ### IMU
 
 ### GPS
-
+```
+ls /dev/ttyACM*
+```
+Update code below with port number found from command above
+```
+rosrun nmea_navsat_driver nmea_serial_driver _port:=/dev/ttyACM* _baud:=115200 #default baud rate is 115200
+```
 ### Compass

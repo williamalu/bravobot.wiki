@@ -15,9 +15,9 @@ rostopic pub /hind/enable std_msgs/Bool "data: true"
 
 ### Hindbrain publishes to
 #### **/motor/port**
-(std_msgs/Int16) The Servo speed value being sent to the port motors.
+(std_msgs/Int16) The value of the global variable `port_speed_actual`, the Servo speed value being sent to the port motors.
 #### **/motor/starboard**
-(std_msgs/Int16) The Servo speed value being sent to the starboard motors.
+(std_msgs/Int16) The value of the global variable `starboard_speed_actual`, the Servo speed value being sent to the starboard motors.
 #### **/hind/state**
 (std_msgs/String) The FSM state, plus the blame of the soft stop.
 * `OK` mode = OK_MODE

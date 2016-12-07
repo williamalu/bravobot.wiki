@@ -19,3 +19,5 @@ OUR TEAM
 From left to right: Jules Risbec, Trent Dye, Lydia Zuehsow, Judy Xu, Raagini Rameschwar, Isaac Vandor, William Lu, Sunny Schroff
 
 ![Team1](https://github.com/williamalu/bravobot/blob/documentation/race.jpg)
+
+Testing bravobot

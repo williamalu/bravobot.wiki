@@ -1,7 +1,7 @@
 ### Publishing Waypoints
 Type:
 
-    rostopic pub /wplist std_msgs/Float64Multiray
+    rostopic pub /wplist std_msgs/Float64MultiArray
 
 Then press tab. The terminal should autocomplete to the format below. You may have to delete some spaces.
 

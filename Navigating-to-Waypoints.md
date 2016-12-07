@@ -1,4 +1,4 @@
-## Publishing Waypoints
+### Publishing Waypoints
 
     rostopic pub /wplist std_msgs/Float64Multiray "layout:
 

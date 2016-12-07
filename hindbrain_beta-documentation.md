@@ -27,6 +27,14 @@ rostopic pub /hind/enable std_msgs/Bool "data: true"
 * `SSTOP.IR` mode = SOFT_STOP_MODE, caused by IR
 
 ## States
+The state machine has three states:
+### OK_MODE
+Signifies that the robot is not in any stopped mode.
+### PHYS_ESTOP_MODE
+Signifies that the EStop has been pressed. Overrides `SOFT_STOP_MODE`.
+### SOFT_STOP_MODE
+Signifies that the Arduino has identified a software stop trigger.
+
 States are handled by the global variable `mode`. There are three states, controlled by the following code (which runs within loop):
 ```c++
 if(is_EStop_ok() == false){

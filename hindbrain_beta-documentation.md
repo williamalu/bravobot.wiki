@@ -7,6 +7,7 @@
 (std_msgs/Bool) A software switch, so that the robot can be stopped from the command line.
 * `false` Trigger a software stop from ROS (default)
 * `true` Release the ROS software stop
+
 **IMPORTANT!!!** Unless you publish a message with the `true` value it will not start.
 ```c++
 rostopic pub /hind/enable std_msgs/Bool "data: true"

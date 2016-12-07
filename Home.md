@@ -1,4 +1,4 @@
-![Bravobot](https://github.com/williamalu/bravobot/blob/documentation/bravo.jpeg)
+![Bravobot](https://github.com/williamalu/bravobot/blob/documentation/bravobot.jpeg)
 
 Welcome to the bravobot wiki!
 

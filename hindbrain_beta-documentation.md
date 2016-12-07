@@ -5,8 +5,8 @@
 (geometry_msgs/Twist) The output of the arbiter.
 #### **/hind/enable**
 (std_msgs/Bool) A software switch, so that the robot can be stopped from the command line.
-* `false` Trigger a software stop from ROS (default)
-* `true` Release the ROS software stop
+* `false` Trigger a software stop from ROS (default). This will stop the robot.
+* `true` Release the ROS software stop. This will start the robot if unhindered.
 
 **IMPORTANT!!!** Unless you publish a message with the `true` value it will not start.
 ```c++

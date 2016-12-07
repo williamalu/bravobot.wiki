@@ -1,3 +1,5 @@
+### Pin diagram for Arduino hindbrain
+
 ```c++
 #define PORT_MOTORS 10
 #define STARBOARD_MOTORS 11

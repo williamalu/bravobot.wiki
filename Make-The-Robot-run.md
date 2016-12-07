@@ -20,6 +20,12 @@ rosrun camera_proc camera_cmd
 ```
 
 ## LIDAR
+```
+ls /dev/ttyACM*
+Save resulting port for LIDAR
+```
+rosrun urg_node urg_node _serial_port:=/dev/ttyACM* (Replace * with port number found from command above)
+```
 
 # Forebrain
 

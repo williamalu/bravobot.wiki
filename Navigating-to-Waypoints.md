@@ -1,4 +1,9 @@
 ### Publishing Waypoints
+Type:
+
+    rostopic pub /wplist std_msgs/Float64Multiray "layout:
+
+Then press tab. The terminal should autocomplete to the format below.
 
     rostopic pub /wplist std_msgs/Float64Multiray "layout:
 

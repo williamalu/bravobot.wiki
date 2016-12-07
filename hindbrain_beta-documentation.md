@@ -39,3 +39,4 @@ if(is_EStop_ok() == false){
     mode = SOFT_STOP_MODE;
   }
 ```
+The soft stop can be triggered by multiple things (the IR and a ROS subscription).

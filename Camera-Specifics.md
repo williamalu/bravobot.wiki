@@ -37,3 +37,14 @@ Values for Purple Squares and Borders
 *   Green   ...     45 - 108     39 - 153    92 - 255
 *   Blue    ...     92 - 135     62 - 176    32 - 126
 *   Purple  ...     109 - 139    58 - 148    43 - 87
+
+# Obstacle Detection
+
+Values for Orange Cone and Red Float:
+* Blur = #
+* LowerH = #
+* UpperH = #
+* LowerS = #
+* UpperS = # 
+* LowerV = #
+* UpperV = #

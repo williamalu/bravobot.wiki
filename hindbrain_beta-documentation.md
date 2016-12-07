@@ -25,3 +25,17 @@ rostopic pub /hind/enable std_msgs/Bool "data: true"
 * `SSTOP.BOTH` mode = SOFT_STOP_MODE, caused by both IR and Software
 * `SSTOP.ROS` mode = SOFT_STOP_MODE, caused by Software
 * `SSTOP.IR` mode = SOFT_STOP_MODE, caused by IR
+
+## States
+States are handled by the global variable `mode`. There are three states, controlled by the following code (which runs within loop):
+```c++
+if(is_EStop_ok() == false){
+    mode = PHYS_ESTOP_MODE;
+  }
+  else if(is_IR_ok() == true && is_ROS_ok() == true){
+    mode = OK_MODE;
+  }
+  else if(is_IR_ok() == false || is_ROS_ok() == false){
+    mode = SOFT_STOP_MODE;
+  }
+```

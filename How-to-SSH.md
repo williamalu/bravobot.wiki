@@ -1,6 +1,6 @@
 **Over Ethernet:**
 
-1. Plug into odroid and do the network connection thing
+1. Plug into odroid and do the network connection thing (ifconfig)
 
 2. Run `nmap 10.42.0.0/24`
 

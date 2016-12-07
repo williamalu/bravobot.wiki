@@ -40,3 +40,7 @@ if(is_EStop_ok() == false){
   }
 ```
 The soft stop can be triggered by multiple things (the IR and a ROS subscription).
+
+## Important Global Variables
+* `port_speed_commanded` and `starboard_speed_commanded` The port motor and starboard motor speed (Servo value) requested by the arbiter. As the arbiter may request really sharp changes in speed, this is **not** the value that gets sent directly to the motors.
+* `port_speed_actual` and `starboard_speed_actual` The actual speed that gets sent to the motors. The values of these variables are assigned in updateRampingSpeed().

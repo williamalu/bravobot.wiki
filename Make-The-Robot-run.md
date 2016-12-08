@@ -1,14 +1,23 @@
 #Steps to making the robot run
-1. Power on robot
-2. Turn on power to USB hub
-2. SSH into Odroid on robot (see <https://github.com/williamalu/bravobot/wiki/How-to-SSH/> for full documentation)
-3. Run code blocks below underneath:
+1. Unplug Arduino
+2. Power on robot
+3. Turn on power to USB hub
+4. Wait (for a few seconds)
+5. Plug in Arduino
+6. SSH into Odroid on robot (see <https://github.com/williamalu/bravobot/wiki/How-to-SSH/> for full documentation)
+##On Odroid
+7. Start Roscore
+8. cd into catkin_ws/src/bravobot
+9. Ensure latest code and catkin_make
+10. Run roslaunch sensors.launch
+11. Rosrun code blocks below:
 * Hindbrain
 * Midbrain
 * Forebrain
-4. Verify code is running properly by running:
+12. Verify code is running properly by running:
 ```
 rostopic list
+rostopic echo /name of topic you want to check
 ```
 
 ##Hindbrain

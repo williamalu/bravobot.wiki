@@ -5,6 +5,7 @@
 4. Wait (for a few seconds)
 5. Plug in Arduino
 6. SSH into Odroid on robot (see <https://github.com/williamalu/bravobot/wiki/How-to-SSH/> for full documentation)
+
 ## On Odroid
 7. Start Roscore
 8. cd into catkin_ws/src/bravobot

@@ -62,6 +62,7 @@ rosrun waypoint WaypointFinder
 ### GPS
 ```
 ls /dev/ttyACM*
+rosrun waypoint WaypointFinder
 ```
 Update code below with port number found from command above
 ```

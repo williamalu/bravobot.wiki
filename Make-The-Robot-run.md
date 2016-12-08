@@ -53,7 +53,9 @@ rosrun urg_node urg_node _serial_port:=/dev/ttyACM* (Replace * with port number 
 ```
 
 ## Forebrain
-   rosrun waypoint WaypointFinder
+```
+rosrun waypoint WaypointFinder
+```
 
 ### IMU
 

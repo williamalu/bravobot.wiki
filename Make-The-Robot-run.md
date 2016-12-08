@@ -1,5 +1,6 @@
 #Steps to making the robot run
 1. Power on robot
+2. Turn on power to USB hub
 2. SSH into Odroid on robot (see <https://github.com/williamalu/bravobot/wiki/How-to-SSH/> for full documentation)
 3. Run code blocks below underneath:
 * Hindbrain

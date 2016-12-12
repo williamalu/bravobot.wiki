@@ -28,3 +28,6 @@ Enter your waypoints in data and press enter.
 
 ### Testing with a rosbag
     rosbag play rosbags/2016-11-18_around_the_o_1.bag
+
+### Output code
+![Waypoint code](https://github.com/williamalu/bravobot/blob/documentation/waypointwork.png)

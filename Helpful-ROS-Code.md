@@ -23,3 +23,7 @@ int main(int argc, char **argv)
 }
 
 ```
+
+###To set ROS_IP:
+
+$export ROS_IP='your IP address' 
